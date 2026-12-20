@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
   <title id="title">Lavi retro terminal</title>
-  <desc id="desc">A retro CRT computer boots up and types a short, sarcastic introduction.</desc>
+  <desc id="desc">A retro CRT computer boots up and displays Lakshit's introduction.</desc>
   <defs>
     <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#343a3d"/><stop offset="1" stop-color="#171b1d"/>
@@ -29,20 +29,19 @@
       <text x="240" y="198" opacity="0">lavi@personal-space ~ % whoami
         <animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".25s" fill="freeze"/>
       </text>
-      <text x="240" y="246" opacity="0">Lakshit
-        <animate attributeName="opacity" from="0" to="1" begin="2.5s" dur=".3s" fill="freeze"/>
+    </g>
+    <text x="240" y="257" opacity="0" fill="#ffc66d" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="bold" letter-spacing="1" filter="url(#glow)">Lakshit
+      <animate attributeName="opacity" from="0" to="1" begin="2.5s" dur=".35s" fill="freeze"/>
+    </text>
+    <g fill="#a4ffbf" font-family="Consolas, 'Courier New', monospace" font-size="19" filter="url(#glow)">
+      <text x="240" y="310" opacity="0">Computer Science student
+        <animate attributeName="opacity" from="0" to="1" begin="3.3s" dur=".25s" fill="freeze"/>
       </text>
-      <text x="240" y="294" opacity="0">engineering student
-        <animate attributeName="opacity" from="0" to="1" begin="3.2s" dur=".25s" fill="freeze"/>
+      <text x="240" y="348" opacity="0">Building software, AI, desktop apps &amp; web.
+        <animate attributeName="opacity" from="0" to="1" begin="4.2s" dur=".25s" fill="freeze"/>
       </text>
-      <text x="240" y="330" opacity="0">occasionally writes code
-        <animate attributeName="opacity" from="0" to="1" begin="3.9s" dur=".25s" fill="freeze"/>
-      </text>
-      <text x="240" y="366" opacity="0">regularly questions why it works
-        <animate attributeName="opacity" from="0" to="1" begin="4.6s" dur=".25s" fill="freeze"/>
-      </text>
-      <text x="240" y="402" opacity="0">still figuring things out.
-        <animate attributeName="opacity" from="0" to="1" begin="5.3s" dur=".25s" fill="freeze"/>
+      <text x="240" y="402" opacity="0">lavi@personal-space ~ % _
+        <animate attributeName="opacity" from="0" to="1" begin="5.1s" dur=".25s" fill="freeze"/>
       </text>
     </g>
   </g>
