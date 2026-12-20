@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">Lavi retro terminal</title>
+  <desc id="desc">A retro CRT computer boots up and types a short, sarcastic introduction.</desc>
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#343a3d"/><stop offset="1" stop-color="#171b1d"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071510"/><stop offset="1" stop-color="#020806"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="screenClip"><rect x="205" y="95" width="590" height="330" rx="12"/></clipPath>
+  </defs>
+  <rect width="1000" height="560" fill="#090d0e"/>
+  <g opacity=".18" fill="#7b927e">
+    <circle cx="100" cy="80" r="1.5"/><circle cx="870" cy="105" r="1"/><circle cx="130" cy="460" r="1"/><circle cx="900" cy="430" r="1.5"/>
+  </g>
+  <ellipse cx="500" cy="485" rx="330" ry="22" fill="#000" opacity=".55"/>
+  <rect x="160" y="45" width="680" height="435" rx="34" fill="url(#case)" stroke="#596164" stroke-width="3"/>
+  <rect x="183" y="68" width="634" height="382" rx="22" fill="#111719" stroke="#080b0c" stroke-width="5"/>
+  <rect x="205" y="95" width="590" height="330" rx="12" fill="url(#screen)" stroke="#65716b" stroke-width="3"/>
+  <g clip-path="url(#screenClip)">
+    <path d="M205 115H795M205 145H795M205 175H795M205 205H795M205 235H795M205 265H795M205 295H795M205 325H795M205 355H795M205 385H795" stroke="#6ef5a0" opacity=".045"/>
+    <rect x="205" y="95" width="590" height="330" fill="#55ff9b" opacity=".025"/>
+    <g fill="#a4ffbf" font-family="Consolas, 'Courier New', monospace" font-size="22" filter="url(#glow)">
+      <text x="240" y="150" opacity="0">BOOTING PERSONAL SPACE...
+        <animate attributeName="opacity" from="0" to="1" begin=".5s" dur=".25s" fill="freeze"/>
+      </text>
+      <text x="240" y="198" opacity="0">lavi@personal-space ~ % whoami
+        <animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".25s" fill="freeze"/>
+      </text>
+      <text x="240" y="246" opacity="0">Lakshit
+        <animate attributeName="opacity" from="0" to="1" begin="2.5s" dur=".3s" fill="freeze"/>
+      </text>
+      <text x="240" y="294" opacity="0">engineering student
+        <animate attributeName="opacity" from="0" to="1" begin="3.2s" dur=".25s" fill="freeze"/>
+      </text>
+      <text x="240" y="330" opacity="0">occasionally writes code
+        <animate attributeName="opacity" from="0" to="1" begin="3.9s" dur=".25s" fill="freeze"/>
+      </text>
+      <text x="240" y="366" opacity="0">regularly questions why it works
+        <animate attributeName="opacity" from="0" to="1" begin="4.6s" dur=".25s" fill="freeze"/>
+      </text>
+      <text x="240" y="402" opacity="0">still figuring things out.
+        <animate attributeName="opacity" from="0" to="1" begin="5.3s" dur=".25s" fill="freeze"/>
+      </text>
+    </g>
+  </g>
+  <circle cx="770" cy="458" r="5" fill="#9bffb4"/>
+  <text x="500" y="515" text-anchor="middle" fill="#718078" font-family="Consolas, monospace" font-size="12" letter-spacing="4">PERSONAL SPACE // 2026</text>
+</svg>
