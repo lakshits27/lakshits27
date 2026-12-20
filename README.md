@@ -1,11 +1,25 @@
-<h1 align="center">Hi, I'm Lavi.</h1>
+<h1 align="center">Hey, I'm Lavi 👋</h1>
 
 <p align="center">
-  Curious about technology, AI, games, space and everything in between.
+  Computer Science student who enjoys building things and exploring new ideas.
 </p>
 
 <p align="center">
-  <a href="https://github.com/hmmlavi">Main GitHub</a>
-  ·
-  <a href="https://github.com/lakshits27?tab=repositories">Repositories</a>
+  <a href="https://lakshitsingh.pages.dev/">Portfolio</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/hmmlavi">GitHub</a>
+</p>
+
+---
+
+### A little about me
+
+- Interested in software, AI, and the web
+- Curious about how things work
+- Always learning, experimenting, and building
+
+---
+
+<p align="center">
+  <i>Keep exploring. Keep building.</i>
 </p>
